@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./assets/banner.svg.png" alt="Salim Ben Slim — Full-Stack Software Engineer" width="100%" />
+<img src="./assets/banner.svg.png" alt="Salim Ben Slim — Senior Full-Stack Web Developer" width="100%" />
 
 <img src="./assets/typing.svg" alt="Building products. Engineering systems. Solving problems." width="85%" />
 
-**Full-Stack Software Engineer · Tunisia 🇹🇳 · Open to International Opportunities**
+**Senior Full-Stack Web Developer · Tunisia 🇹🇳 · Open to International Opportunities**
 
 [GitHub](https://github.com/salimBenSlim1) · [LinkedIn](https://www.linkedin.com/in/salim-ben-slim/) · [Email](mailto:salimbenslim09@gmail.com)
 
@@ -14,7 +14,7 @@
 
 ### `> whoami`
 
-I'm **Salim Ben Slim**, a Full-Stack Software Engineer based in Tunisia. I build web applications and SaaS products across the development lifecycle — from frontend architecture and backend APIs to data modeling, deployment, and production troubleshooting.
+I'm **Salim Ben Slim**, a Senior Full-Stack Web Developer based in Tunisia. I build web applications and SaaS products across the development lifecycle — from frontend architecture and backend APIs to data modeling, deployment, and production troubleshooting.
 
 I enjoy turning complex requirements into software that is **useful, reliable, secure, and maintainable**. My work spans product development, real-time workflows, integrations, and cloud-hosted applications.
 
