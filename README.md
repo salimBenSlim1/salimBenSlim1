@@ -1,10 +1,12 @@
 <div align="center">
 
-<img src="./assets/banner.svg.png" alt="Salim Ben Slim — Full-Stack Engineer, Debugging and Systems Internals" width="100%" />
+<img src="./assets/banner.svg.png" alt="Salim Ben Slim — Full-Stack Software Engineer" width="100%" />
 
-<img src="./assets/typing.svg" alt="Life is a debugging session. Reproduce, trace, understand, fix, verify." width="85%" />
+<img src="./assets/typing.svg" alt="Building products. Engineering systems. Solving problems." width="85%" />
 
-**Based in Tunisia 🇹🇳 · Building real products · Understanding systems**
+**Full-Stack Software Engineer · Tunisia 🇹🇳 · Open to International Opportunities**
+
+[GitHub](https://github.com/salimBenSlim1) · [LinkedIn](https://www.linkedin.com/in/salim-ben-slim/) · [Email](mailto:salimbenslim09@gmail.com)
 
 </div>
 
@@ -12,51 +14,27 @@
 
 ### `> whoami`
 
-I'm a full-stack developer based in **Tunisia**. I build web applications and SaaS products, from the interface to the backend and deployment.
+I'm **Salim Ben Slim**, a Full-Stack Software Engineer based in Tunisia. I build web applications and SaaS products across the development lifecycle — from frontend architecture and backend APIs to data modeling, deployment, and production troubleshooting.
 
-What keeps me curious is the part you don't always see: **why a system behaves the way it does**, especially when something breaks.
+I enjoy turning complex requirements into software that is **useful, reliable, secure, and maintainable**. My work spans product development, real-time workflows, integrations, and cloud-hosted applications.
 
-- 🛠️ **Building:** Full-stack applications, APIs, and real-time experiences.
-- 🔍 **Investigating:** Node.js internals, async execution, HTTP, and security.
-- 🧠 **Thinking about:** System design, reliability, performance, and debugging.
-- 🎯 **My approach:** Reproduce → Trace → Understand → Fix → Verify.
+- **Product engineering:** Taking features from requirements through implementation and delivery.
+- **Frontend:** Building responsive interfaces and maintainable component architectures.
+- **Backend:** Designing APIs, authentication, business logic, and database-backed workflows.
+- **Real-time systems:** Implementing event-driven updates and operational workflows.
+- **Delivery:** Containerizing, deploying, and improving applications in production environments.
 
-### `> exploring --under-the-hood`
+### `> engineering --focus`
 
-I don't just want to know what code does. I want to understand how it actually executes, and my curiosity goes below the application layer: into memory, CPU execution, and the machinery that turns source code into runtime behavior.
-
-<div align="center">
-
-<img src="./assets/cpu-memory.svg" alt="Animated diagram of the CPU fetching instructions from RAM, executing them, and writing results back" width="100%" />
-
-</div>
-
-**How I picture it:** the CPU is fast but forgetful. It only holds a handful of values in **registers**, so everything else lives in **RAM**. The **instruction pointer** (`RIP`) says which instruction runs next; the CPU **fetches** it from memory, **decodes** it, **executes** it in the ALU, and **writes the result** back to a register or to memory. Every bug I chase eventually comes down to that loop.
-
-- 🧱 **CPU & memory:** registers, the stack and heap, virtual memory, calling conventions, and how stack frames change on every function call.
-- 🐞 **Debugging & reverse engineering:** stepping through code with breakpoints, reading disassembly, and inspecting registers and memory.
-- 🌐 **Runtime internals:** the Node.js event loop, V8, async execution, and how errors propagate.
-- 🔐 **Networking & security:** TCP/IP, HTTP parsing, reverse proxies, and where application security breaks down.
-
-<details>
-<summary><b>What a single line of code looks like to the CPU</b></summary>
-<br />
-
-```c
-int x = a + 5;
-```
-
-```asm
-mov  eax, DWORD PTR [rbp-4]   ; load `a` from the stack (memory) into a register
-add  eax, 5                   ; the ALU adds 5 inside the CPU
-mov  DWORD PTR [rbp-8], eax   ; store the result back to `x` on the stack
-```
-
-Three instructions, two trips to memory, one trip through the ALU. Watching this happen in a debugger is what makes "it works" turn into "I know why it works."
-
-</details>
-
-> My favorite question isn't *"why did this fail?"* but *"what exactly happened between the instruction and the failure?"*
+| Domain | Engineering focus |
+|:---|:---|
+| Frontend engineering | React, Next.js, Angular, TypeScript, component architecture, responsive UI |
+| Backend engineering | Node.js, Express, NestJS, Python, Flask, REST API design |
+| Data & persistence | MongoDB, PostgreSQL, MySQL, Sequelize, data modeling, transactions |
+| Application security | Authentication, authorization, JWT, validation, secure API design |
+| Real-time applications | Socket.IO, WebSockets, event-driven workflows |
+| Infrastructure | Docker, AWS EC2, Linux, Nginx, PM2, CI/CD |
+| Software quality | Separation of concerns, error handling, debugging, maintainability |
 
 ### `> tech --stack`
 
@@ -64,100 +42,122 @@ Three instructions, two trips to memory, one trip through the ALU. Watching this
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=ts,js,py,cpp&perline=8" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=ts,js,py,java,cpp&perline=8" alt="TypeScript, JavaScript, Python, Java and C++" />
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&perline=8" alt="Frontend" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,angular,vue,nuxt,tailwind,html,css&perline=8" alt="React, Next.js, Angular, Vue, Nuxt, Tailwind CSS, HTML and CSS" />
 
-**Backend & Data**
+**Backend**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,mysql,redis&perline=8" alt="Backend and data" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,flask&perline=8" alt="Node.js, Express, NestJS and Flask" />
 
-**Debugging & Systems**
+**Databases**
 
-<img src="https://img.shields.io/badge/GDB-A42E2B?style=for-the-badge&logo=gnu&logoColor=white" alt="GDB" />
-<img src="https://img.shields.io/badge/IDA%20Free-1f6feb?style=for-the-badge" alt="IDA Free" />
-<img src="https://img.shields.io/badge/x64dbg-30363d?style=for-the-badge" alt="x64dbg" />
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
-<img src="https://img.shields.io/badge/Assembly-x86--64-6e40c9?style=for-the-badge" alt="x86-64 Assembly" />
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis&perline=8" alt="MongoDB, PostgreSQL, MySQL and Redis" />
 
-**Infrastructure & Tools**
+**Cloud, DevOps & Tools**
 
-<img src="https://skillicons.dev/icons?i=docker,aws,nginx,git,github,githubactions,linux&perline=8" alt="Infrastructure and tools" />
+<img src="https://skillicons.dev/icons?i=docker,aws,nginx,linux,git,github,githubactions,postman&perline=8" alt="Docker, AWS, Nginx, Linux, Git, GitHub, GitHub Actions and Postman" />
 
 </div>
 
-### `> experience --highlights`
+### `> selected-work --projects`
 
-<table>
-<tr>
-<td width="50%" valign="top">
+#### ☕ CoffAI — Café Management SaaS
 
-**☕ CoffAI — Café SaaS**
+A SaaS platform designed to streamline café operations, from customer ordering to staff workflows.
 
-Built and deployed a café management platform with ordering workflows, role-based access, real-time updates, and station-based printing.
+- QR-based digital menus and customer ordering.
+- Role-based order management for staff and operational stations.
+- Real-time order updates using Socket.IO.
+- Café-level data isolation and access control.
+- Printing workflows for kitchen, bar, and cashier stations.
+- Inventory workflows and operational dashboards.
+- Backend deployment on AWS with Linux, Nginx, and PM2.
 
+**Technologies:** React · Node.js · Express · Sequelize · SQL · Socket.IO · AWS
 
+[Visit CoffAI](https://coffai.tn)
 
-</td>
-<td width="50%" valign="top">
+#### 🤖 Flask RAG — Document Question Answering
 
-**⚙️ Full-Stack Product Engineering**
+A document-focused Retrieval-Augmented Generation application.
 
-Worked on production web applications spanning frontend interfaces, backend APIs, authentication, database workflows, and deployments.
+- PDF ingestion, text extraction, and chunking.
+- Retrieval-based context for document question answering.
+- Groq API integration.
+- Docker-based local development.
+- GitHub Actions CI/CD.
 
+**Technologies:** Python · Flask · RAG · Groq · Docker · GitHub Actions
 
+[Repository](https://github.com/salimBenSlim1/flask-project)
 
-</td>
-</tr>
-</table>
+#### 🅰️ Angular Project — Frontend Engineering
 
-> Some of my professional work is in private repositories. I share independent experiments and public projects as they become ready.
+An independent project focused on Angular application development and modern frontend practices.
 
-### `> interests --deep-dive`
+[Repository](https://github.com/salimBenSlim1/angular-project)
 
-| Building systems | Understanding systems |
-| :--- | :--- |
-| SaaS applications and APIs | Node.js event loop and async behavior |
-| Real-time features | Error propagation and observability |
-| Authentication and authorization | HTTP parsing and application security |
-| Database-backed workflows | Performance and scalability trade-offs |
+#### 🍽️ Café Application — Full-Stack Development
 
-### `> github --activity`
+A café application split across frontend and backend repositories, focused on an integrated product and database-backed workflows.
 
-See my [repositories](https://github.com/salimBenSlim1?tab=repositories), [contributions](https://github.com/salimBenSlim1?tab=overview), and [activity](https://github.com/salimBenSlim1?tab=activity).
+[Frontend](https://github.com/salimBenSlim1/cafeapp-frontend) · [Backend](https://github.com/salimBenSlim1/cafeapp-api)
 
-*GitHub's own contribution graph shows live activity. I don't embed third-party stats here, so the visuals won't disappear when external image APIs reach their limits.*
+#### 🔎 HTTP Request Smuggling Lab
 
-<details>
-<summary><b>How I approach debugging</b></summary>
-<br />
+A security-focused lab for exploring HTTP request parsing and proxy/backend discrepancies in a controlled environment.
+
+[Repository](https://github.com/salimBenSlim1/http-request-smuggling-lab)
+
+### `> experience --in-practice`
+
+I've contributed to professional and independent product development, including:
+
+- Building and extending full-stack web applications using React, Next.js, Node.js, and related technologies.
+- Implementing backend APIs, authentication flows, integrations, and database workflows.
+- Developing SaaS features involving real-time communication and operational dashboards.
+- Working with Docker, Linux servers, reverse proxies, cloud deployments, and CI/CD.
+- Collaborating on existing codebases and delivering features within established application architectures.
+
+Some professional work is maintained in private repositories and cannot be shared publicly.
+
+### `> how-i-work --delivery`
 
 ```text
-Observe the symptoms
-    ↓
-Reproduce the problem
-    ↓
-Trace the execution path
-    ↓
-Explain the root cause
-    ↓
-Fix the behavior
-    ↓
-Verify the assumptions
+Understand the requirement
+        ↓
+Design the solution
+        ↓
+Build in small, testable steps
+        ↓
+Validate behavior and edge cases
+        ↓
+Deploy and observe
+        ↓
+Iterate based on what the product needs
 ```
 
-A passing test tells me something works under the tested conditions. Understanding the execution path helps me reason about what happens outside them.
+I value clear interfaces, explicit error handling, secure defaults, maintainable code, and engineering decisions that solve real product problems without unnecessary complexity.
 
-</details>
+### `> github --explore`
+
+Explore my work and development activity:
+
+- [All repositories](https://github.com/salimBenSlim1?tab=repositories)
+- [Contribution history](https://github.com/salimBenSlim1?tab=overview)
+- [Recent activity](https://github.com/salimBenSlim1?tab=activity)
 
 ---
 
 <div align="center">
 
-<img src="./assets/footer-wave.svg" alt="Build. Debug. Understand. Improve." width="100%" />
+<img src="./assets/footer-wave.svg" alt="Build. Ship. Improve." width="100%" />
 
-<sub>Thanks for stopping by — feel free to explore my repositories.</sub>
+**Build thoughtfully. Ship reliably. Keep improving.**
+
+<sub>Thanks for visiting — feel free to explore my repositories or get in touch.</sub>
 
 </div>
