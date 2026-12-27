@@ -64,6 +64,20 @@ I enjoy turning complex requirements into software that is **useful, reliable, s
 
 ### `> selected-work --projects`
 
+#### 🧩 Personal Todo App — Architecture Design
+
+A lightweight personal task-management application designed around simplicity, low operational overhead, and a serverless-first approach.
+
+- Designed for a single user accessing the app from a phone or laptop.
+- Supabase handles authentication, database, and API capabilities.
+- Static hosting serves the frontend, avoiding the need to manage application servers.
+- Capacity planning based on a deliberately small workload, keeping the architecture simple and cost-efficient.
+- Architecture modeled and documented with Archwise.
+
+**Architecture:** Static frontend · Supabase · Managed authentication · Managed database
+
+[Explore the architecture in Archwise](https://archwise-eight.vercel.app/)
+
 #### ☕ CoffAI — Café Management SaaS
 
 A SaaS platform designed to streamline café operations, from customer ordering to staff workflows.
