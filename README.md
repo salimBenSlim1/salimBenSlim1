@@ -1,177 +1,137 @@
 <div align="center">
 
-<img src="./assets/banner.svg.png" alt="Salim Ben Slim — Senior Full-Stack Web Developer" width="100%" />
+# Salim Ben Slim
 
-<img src="./assets/typing.svg" alt="Building products. Engineering systems. Solving problems." width="85%" />
+### Full-Stack Engineer · TypeScript · Node.js · React · Python
 
-**Senior Full-Stack Web Developer · Tunisia 🇹🇳 · Open to International Opportunities**
+Building reliable web products, backend systems, and practical software architecture.
 
-[GitHub](https://github.com/salimBenSlim1) · [LinkedIn](https://www.linkedin.com/in/salim-ben-slim/) · [Email](mailto:salimbenslim09@gmail.com)
+**Tunisia · Remote · Open to international opportunities**
+
+[Portfolio projects](#selected-projects) · [GitHub](https://github.com/salimBenSlim1) · [LinkedIn](https://www.linkedin.com/in/salim-ben-slim/) · [Email](mailto:salimbenslim09@gmail.com) · [CoffAI](https://coffai.tn)
 
 </div>
 
 ---
 
-### `> whoami`
+## About
 
-I'm **Salim Ben Slim**, a Senior Full-Stack Web Developer based in Tunisia. I build web applications and SaaS products across the development lifecycle — from frontend architecture and backend APIs to data modeling, deployment, and production troubleshooting.
+I'm a full-stack engineer with **3+ years of software development experience**, working across TypeScript/JavaScript and Python. I build applications from data modeling and API design through frontend implementation, deployment, and production operations.
 
-I enjoy turning complex requirements into software that is **useful, reliable, secure, and maintainable**. My work spans product development, real-time workflows, integrations, and cloud-hosted applications.
+My interests include multi-tenant SaaS, secure APIs, real-time workflows, search-driven features, system design, and developer tooling. I care about maintainable architecture, clear boundaries, reliable behavior, and choosing solutions that fit the actual problem.
 
-- **Product engineering:** Taking features from requirements through implementation and delivery.
-- **Frontend:** Building responsive interfaces and maintainable component architectures.
-- **Backend:** Designing APIs, authentication, business logic, and database-backed workflows.
-- **Real-time systems:** Implementing event-driven updates and operational workflows.
-- **Delivery:** Containerizing, deploying, and improving applications in production environments.
+## Core skills
 
-### `> engineering --focus`
+| Area | Technologies and practices |
+|---|---|
+| Languages | TypeScript, JavaScript, Python |
+| Frontend | React, Next.js, Vue, Nuxt, Angular, Tailwind CSS |
+| Backend | Node.js, Express, NestJS, Flask, REST APIs, WebSockets |
+| Data | PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch, Cosmos DB |
+| Cloud & delivery | AWS EC2, Azure, Docker, Linux, Nginx, PM2, CI/CD |
+| Engineering | Multi-tenant systems, authentication, RBAC, data modeling, integrations, testing, system design |
+| AI | LLM APIs, Retrieval-Augmented Generation (RAG), Groq |
 
-| Domain | Engineering focus |
-|:---|:---|
-| Frontend engineering | React, Next.js, Angular, TypeScript, component architecture, responsive UI |
-| Backend engineering | Node.js, Express, NestJS, Python, Flask, REST API design |
-| Data & persistence | MongoDB, PostgreSQL, MySQL, Sequelize, data modeling, transactions |
-| Application security | Authentication, authorization, JWT, validation, secure API design |
-| Real-time applications | Socket.IO, WebSockets, event-driven workflows |
-| Infrastructure | Docker, AWS EC2, Linux, Nginx, PM2, CI/CD |
-| Software quality | Separation of concerns, error handling, debugging, maintainability |
+## Selected projects
 
-### `> tech --stack`
+### [Archwise](https://archwise-eight.vercel.app/) — System design and architecture planning
 
-<div align="center">
+An interactive project for exploring application architecture, modeling components, and thinking through infrastructure and capacity decisions before implementation.
 
-**Languages**
+- Helps turn product requirements into an architecture that can be discussed and refined.
+- Focuses on system components, infrastructure choices, and capacity estimation.
+- Built as a practical system-design learning and planning tool.
 
-<img src="https://skillicons.dev/icons?i=ts,js,py,java,cpp&perline=8" alt="TypeScript, JavaScript, Python, Java and C++" />
+**Stack:** Next.js · TypeScript · React
 
-**Frontend**
+[Live application](https://archwise-eight.vercel.app/) · [Source code](https://github.com/salimBenSlim1/archwise)
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,angular,vue,nuxt,tailwind,html,css&perline=8" alt="React, Next.js, Angular, Vue, Nuxt, Tailwind CSS, HTML and CSS" />
+### [CoffAI](https://coffai.tn) — Café management SaaS
 
-**Backend**
+An independent SaaS product I'm building to simplify day-to-day café operations.
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,flask&perline=8" alt="Node.js, Express, NestJS and Flask" />
+- QR menus and customer ordering.
+- Staff workflows and order management across operational stations.
+- Real-time order updates with Socket.IO.
+- Café-level data isolation and role-based access.
+- Kitchen, bar, and cashier printing workflows.
+- Inventory and operational dashboards.
 
-**Databases**
+**Stack:** React · Node.js · Express · Sequelize · SQL · Socket.IO · AWS
 
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis&perline=8" alt="MongoDB, PostgreSQL, MySQL and Redis" />
+[Product website](https://coffai.tn) · [Frontend](https://github.com/salimBenSlim1/cafeapp-web) · [Backend](https://github.com/salimBenSlim1/cafeapp-api)
 
-**Cloud, DevOps & Tools**
+### [Flask RAG](https://github.com/salimBenSlim1/flask-project) — Document question answering
 
-<img src="https://skillicons.dev/icons?i=docker,aws,nginx,linux,git,github,githubactions,postman&perline=8" alt="Docker, AWS, Nginx, Linux, Git, GitHub, GitHub Actions and Postman" />
-
-</div>
-
-### `> selected-work --projects`
-
-#### 🧩 Personal Todo App — Architecture Design
-
-A lightweight personal task-management application designed around simplicity, low operational overhead, and a serverless-first approach.
-
-- Designed for a single user accessing the app from a phone or laptop.
-- Supabase handles authentication, database, and API capabilities.
-- Static hosting serves the frontend, avoiding the need to manage application servers.
-- Capacity planning based on a deliberately small workload, keeping the architecture simple and cost-efficient.
-- Architecture modeled and documented with Archwise.
-
-**Architecture:** Static frontend · Supabase · Managed authentication · Managed database
-
-[Explore the architecture in Archwise](https://archwise-eight.vercel.app/)
-
-#### ☕ CoffAI — Café Management SaaS
-
-A SaaS platform designed to streamline café operations, from customer ordering to staff workflows.
-
-- QR-based digital menus and customer ordering.
-- Role-based order management for staff and operational stations.
-- Real-time order updates using Socket.IO.
-- Café-level data isolation and access control.
-- Printing workflows for kitchen, bar, and cashier stations.
-- Inventory workflows and operational dashboards.
-- Backend deployment on AWS with Linux, Nginx, and PM2.
-
-**Technologies:** React · Node.js · Express · Sequelize · SQL · Socket.IO · AWS
-
-[Visit CoffAI](https://coffai.tn)
-
-#### 🤖 Flask RAG — Document Question Answering
-
-A document-focused Retrieval-Augmented Generation application.
+A Python application exploring document ingestion and retrieval-augmented question answering.
 
 - PDF ingestion, text extraction, and chunking.
-- Retrieval-based context for document question answering.
+- Retrieval-based context for question answering.
 - Groq API integration.
-- Docker-based local development.
-- GitHub Actions CI/CD.
+- Docker-based development and GitHub Actions.
 
-**Technologies:** Python · Flask · RAG · Groq · Docker · GitHub Actions
+**Stack:** Python · Flask · RAG · Groq · Docker · GitHub Actions
 
-[Repository](https://github.com/salimBenSlim1/flask-project)
+[Source code](https://github.com/salimBenSlim1/flask-project)
 
-#### 🅰️ Angular Project — Frontend Engineering
+### [HTTP Request Smuggling Lab](https://github.com/salimBenSlim1/http-request-smuggling-lab)
 
-An independent project focused on Angular application development and modern frontend practices.
+A controlled security lab for exploring HTTP request parsing and proxy/backend discrepancies.
 
-[Repository](https://github.com/salimBenSlim1/angular-project)
+[Source code](https://github.com/salimBenSlim1/http-request-smuggling-lab)
 
-#### 🍽️ Café Application — Full-Stack Development
+### [Computer Vision](https://github.com/salimBenSlim1/computer-vision)
 
-A café application split across frontend and backend repositories, focused on an integrated product and database-backed workflows.
+An independent project exploring computer-vision concepts and implementation.
 
-[Frontend](https://github.com/salimBenSlim1/cafeapp-frontend) · [Backend](https://github.com/salimBenSlim1/cafeapp-api)
+[Source code](https://github.com/salimBenSlim1/computer-vision)
 
-#### 🔎 HTTP Request Smuggling Lab
+### [Angular Project](https://github.com/salimBenSlim1/angular-project)
 
-A security-focused lab for exploring HTTP request parsing and proxy/backend discrepancies in a controlled environment.
+An independent project focused on Angular application development and frontend engineering.
 
-[Repository](https://github.com/salimBenSlim1/http-request-smuggling-lab)
+[Source code](https://github.com/salimBenSlim1/angular-project)
 
-### `> experience --in-practice`
+## Professional experience
 
-I've contributed to professional and independent product development, including:
+### Full-Stack Engineer — Alpha Hub / Konzortia
+**Aug 2026 – Dec 2026**
 
-- Building and extending full-stack web applications using React, Next.js, Node.js, and related technologies.
-- Implementing backend APIs, authentication flows, integrations, and database workflows.
-- Developing SaaS features involving real-time communication and operational dashboards.
-- Working with Docker, Linux servers, reverse proxies, cloud deployments, and CI/CD.
-- Collaborating on existing codebases and delivering features within established application architectures.
+Worked on a private-capital marketplace using Next.js 15, React 19, TypeScript, Elasticsearch, and Azure Cosmos DB.
 
-Some professional work is maintained in private repositories and cannot be shared publicly.
+- Contributed to company and investor account workflows, authentication, and email verification.
+- Worked with search-driven features and data-backed application workflows.
+- Collaborated through Azure DevOps boards, pull requests, and QA processes.
 
-### `> how-i-work --delivery`
+### Full-Stack Developer — K&K Studio
+**Mar 2024 – Jun 2025**
 
-```text
-Understand the requirement
-        ↓
-Design the solution
-        ↓
-Build in small, testable steps
-        ↓
-Validate behavior and edge cases
-        ↓
-Deploy and observe
-        ↓
-Iterate based on what the product needs
-```
+Contributed to client and product development across frontend implementation and web application delivery.
 
-I value clear interfaces, explicit error handling, secure defaults, maintainable code, and engineering decisions that solve real product problems without unnecessary complexity.
+Selected work:
+- **Lootify.io:** Worked on Twitch and Kick integrations, reward and spin workflows, and application features. The product reached 300+ active users.
+- **Spira Nature:** Built frontend e-commerce experiences with React and Tailwind CSS, integrating the Konnect payment flow.
 
-### `> github --explore`
+## Education
 
-Explore my work and development activity:
+- **Bachelor's degree in Data Science & Big Data** — ISIMS (2021–2025)
+- **Full-Stack JavaScript Web Developer Certification** — ReBootKamp (2023)
 
-- [All repositories](https://github.com/salimBenSlim1?tab=repositories)
-- [Contribution history](https://github.com/salimBenSlim1?tab=overview)
-- [Recent activity](https://github.com/salimBenSlim1?tab=activity)
+## How I approach engineering
+
+1. Understand the product requirement and constraints.
+2. Model the data and define clear system boundaries.
+3. Choose the simplest architecture that meets the needs.
+4. Implement in small, testable increments.
+5. Validate failure cases, security, and operational behavior.
+6. Deploy, observe, and improve.
 
 ---
 
 <div align="center">
-
-<img src="./assets/footer-wave.svg" alt="Build. Ship. Improve." width="100%" />
 
 **Build thoughtfully. Ship reliably. Keep improving.**
 
-<sub>Thanks for visiting — feel free to explore my repositories or get in touch.</sub>
+[GitHub repositories](https://github.com/salimBenSlim1?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/salim-ben-slim/) · [Contact me](mailto:salimbenslim09@gmail.com)
 
 </div>
